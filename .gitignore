@@ -1,0 +1,14 @@
+# Ignore Virtual Env
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ignore Environment Variables (Security)
+.env
+
+# Ignore Massive Satellite Data (CRITICAL)
+raw_data/
+processed_chips/
+dataset/
+*.tif
